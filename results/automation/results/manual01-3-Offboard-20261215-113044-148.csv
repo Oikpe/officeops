@@ -1,0 +1,4 @@
+﻿"SamAccountName","Department","Action","Status","ObjectGuid","Error"
+"ab-manual01-0001","Finance","Disable","PASS","fd7830b0-fd33-4f27-8b3b-7a894d66e84f",""
+"ab-manual01-0002","Operations","Disable","PASS","ac26465e-95d8-4cd3-8150-0b95585e61ae",""
+"ab-manual01-0003","IT","Disable","PASS","cc3cd6ae-8610-422c-9509-bf6f5b35d342",""

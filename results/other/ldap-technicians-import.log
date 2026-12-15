@@ -1,0 +1,9 @@
+Processing LDAP server "OfficeOps Active Directory"...
+Import new users from server "OfficeOps Active Directory"...
+ 0/2 [>---------------------------]   0%
+ 2/2 [============================] 100%
++----------------------------+----------+--------------+-------------------+--------------------+
+| LDAP server                | Imported | Synchronized | Deleted from LDAP | Restored from LDAP |
++----------------------------+----------+--------------+-------------------+--------------------+
+| OfficeOps Active Directory | 2        | 0            | 0                 | 0                  |
++----------------------------+----------+--------------+-------------------+--------------------+

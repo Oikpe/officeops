@@ -1,0 +1,4 @@
+﻿"SamAccountName","Department","Action","Status","ObjectGuid","Error"
+"ab-auto01-0001","Finance","Create","PASS","da909ed5-94ed-43f0-b0a1-2e85b13361bf",""
+"ab-auto01-0002","Operations","Create","PASS","cd5b9ec2-76a2-467e-9ac4-0fdfc96e9070",""
+"ab-auto01-0003","IT","Create","PASS","89d05005-297c-465a-95d1-1cf7da6ff6e3",""

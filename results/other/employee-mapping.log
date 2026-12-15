@@ -1,0 +1,28 @@
+=== PREFLIGHT ===
+PASS: 20 employees validated
+=== DEPARTMENT MAPPING ===
+PASS | CREATED | fin.user01 -> Finance
+PASS | CREATED | fin.user02 -> Finance
+PASS | CREATED | fin.user03 -> Finance
+PASS | CREATED | fin.user04 -> Finance
+PASS | CREATED | fin.user05 -> Finance
+PASS | CREATED | fin.user06 -> Finance
+PASS | CREATED | fin.user07 -> Finance
+PASS | CREATED | fin.user08 -> Finance
+PASS | CREATED | ops.user01 -> Operations
+PASS | CREATED | ops.user02 -> Operations
+PASS | CREATED | ops.user03 -> Operations
+PASS | CREATED | ops.user04 -> Operations
+PASS | CREATED | ops.user05 -> Operations
+PASS | CREATED | ops.user06 -> Operations
+PASS | CREATED | ops.user07 -> Operations
+PASS | CREATED | ops.user08 -> Operations
+PASS | CREATED | it.user01 -> IT
+PASS | CREATED | it.user02 -> IT
+PASS | CREATED | it.user03 -> IT
+PASS | CREATED | it.user04 -> IT
+
+=== SUMMARY ===
+Created: 20
+Unchanged: 0
+PASS: 20/20 department memberships verified

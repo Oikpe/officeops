@@ -1,0 +1,14 @@
+=== PREFLIGHT ===
+PASS | PREFLIGHT | helpdesk.l1
+PASS | PREFLIGHT | infra.l2
+
+=== ROLE ASSIGNMENT ===
+CREATED | helpdesk.l1 | Technician
+CREATED | helpdesk.l1 | Service Desk - L1
+PASS | VERIFIED | helpdesk.l1
+CREATED | infra.l2 | Technician
+CREATED | infra.l2 | Infrastructure - L2
+PASS | VERIFIED | infra.l2
+
+PASS: 2/2 technician authorizations verified
+PASS: No Admin or Super-Admin profiles assigned

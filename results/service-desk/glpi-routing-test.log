@@ -1,0 +1,12 @@
+Test started: 2026-12-11T13:52:39.497223
+PASS | QA-01 | CREATED | Ticket ID=1
+  Priority=5 Groups=[5] TTO=1 TTR=2 DeadlineHours=4.0
+PASS | QA-02 | CREATED | Ticket ID=2
+  Priority=4 Groups=[4] TTO=3 TTR=4 DeadlineHours=8.0
+PASS | QA-03 | CREATED | Ticket ID=3
+  Priority=3 Groups=[4] TTO=5 TTR=6 DeadlineHours=24.0
+PASS | QA-04 | CREATED | Ticket ID=4
+  Priority=2 Groups=[4] TTO=7 TTR=8 DeadlineHours=48.0
+PASS | QA-05 | CREATED | Ticket ID=5
+  Priority=1 Groups=[5] TTO=7 TTR=8 DeadlineHours=48.0
+RESULT: 5/5 functional tests passed
